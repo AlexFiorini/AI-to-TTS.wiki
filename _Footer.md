@@ -1,0 +1,1 @@
+Anything unclear or inaccurate? Please open an issue [here](https://github.com/AlexFiorini/AI-to-TTS/issues/new)
