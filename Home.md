@@ -1,6 +1,6 @@
 Welcome to the AI-to-TTS wiki!
 
-Dependencies:
+## Dependencies:
 
 ``` bat
 pip install openai
@@ -8,7 +8,7 @@ pip install gtts
 pip install deep_translator
 ```
 
-Prerequisites:
+## Prerequisites:
 ### OpenAI
 In order to execute this program you need an OpenAI account and you need a Key.  
 1. Firstly, create an account for free at https://openai.com/api/login/.  
