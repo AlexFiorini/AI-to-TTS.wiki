@@ -9,7 +9,7 @@ In order to execute this program you need an OpenAI account and you need a Key.
 - Click on the copy icon and paste it into OpenAI.json into OPENAI_API_KEY or you can set it as an environment variable with the same name.
 ![](https://raw.githubusercontent.com/AlexFiorini/AI-to-TTS/main/Images/Key-generated.png)
 
-## Requisites:
+## Install the requisites:
 
 ``` bat
 pip install -r requirements.txt
