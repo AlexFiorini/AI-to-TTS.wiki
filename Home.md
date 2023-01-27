@@ -1,13 +1,4 @@
 Welcome to the AI-to-TTS wiki!
-
-## Dependencies:
-
-``` bat
-pip install openai
-pip install gtts
-pip install deep_translator
-```
-
 ## Prerequisites:
 ### OpenAI
 In order to execute this program you need an OpenAI account and you need a Key.  
@@ -17,3 +8,15 @@ In order to execute this program you need an OpenAI account and you need a Key.
 ![](https://raw.githubusercontent.com/AlexFiorini/AI-to-TTS/main/Images/Generate-key.png)
 - Click on the copy icon and paste it into OpenAI.json into OPENAI_API_KEY or you can set it as an environment variable with the same name.
 ![](https://raw.githubusercontent.com/AlexFiorini/AI-to-TTS/main/Images/Key-generated.png)
+
+## Requisites:
+
+``` bat
+pip install -r requirements.txt
+```
+
+## Run the software:
+
+``` bat
+py __main__.py
+```
